@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ტაროს სარკე</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Serif+Georgian:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="mist" aria-hidden="true"></div>
+
+    <main class="shell">
+      <header class="head">
+        <p class="sigil" aria-hidden="true">✦</p>
+        <h1>ტაროს სარკე</h1>
+        <p class="sub">დააწერე კითხვა — სამი ბარათი გიპასუხებს ქართულად, მარტივი და ნაზი სიტყვებით</p>
+      </header>
+
+      <section class="panel">
+        <label for="q">შენი კითხვა</label>
+        <textarea
+          id="q"
+          rows="3"
+          maxlength="400"
+          placeholder="მაგალითად: რა მიმართულება მჭირდება ახლა, რომ უფრო მშვიდად ვიყო?"
+        ></textarea>
+        <button type="button" id="go" class="btn">ბარათების ამოღება</button>
+        <p id="hint" class="hint" hidden></p>
+      </section>
+
+      <section id="spread" class="spread" hidden>
+        <h2 class="spread-title">შენი სამეული</h2>
+        <div id="cards" class="cards"></div>
+      </section>
+
+      <section id="answer" class="answer" hidden>
+        <h2>ტაროს პასუხი</h2>
+        <div id="reading" class="reading"></div>
+        <button type="button" id="again" class="btn ghost">სხვა კითხვა</button>
+      </section>
+    </main>
+
+    <footer class="foot">
+      მხოლოდ გასართობად — ეს არ არის სამედიცინო, სამართლებრივი თუ ფინანსური რჩევა.
+    </footer>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

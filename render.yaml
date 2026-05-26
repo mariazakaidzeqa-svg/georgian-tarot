@@ -1,0 +1,14 @@
+# Render.com — Blueprint: New → Blueprint → ატვირთე ეს ფაილი ან დაუკავშირე Git რეპო.
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: tarot-sarkhe
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: frankfurt
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OPENAI_API_KEY
+        sync: false
